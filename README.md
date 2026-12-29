@@ -1,5 +1,9 @@
 # AA Quiromasaje Zaragoza
 
+**[Visitar web corporativa](https://quiromasajezaragoza.es/)** · [Vista del repositorio](https://rubenpalsis.github.io/quiromasaje/Quiromasaje/)
+
+Proyecto de presentación de tratamientos y servicios, con información práctica y contacto para solicitar cita. Incluye un diseño responsive, navegación mediante anclas y páginas legales independientes. **Tecnologías:** HTML5, CSS3 y JavaScript vanilla.
+
 Web del centro de quiromasaje de Andrés Aldea (C/ Miguel Servet, 72 · 50013 Zaragoza).
 
 Sitio estático: HTML, CSS y JavaScript a pelo. **Sin build, sin dependencias, sin `npm install`.**
